@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 2rem;
+}
+
+.gallery {
+    border: 2px solid #555;
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    gap: 1rem;
+}
+
+.featured {
+    /*grid-column: 1 / span 2;*/
+}
+
+.card {
+    background-color: #eeeeee;
+    border: 2px solid #333;
+    padding: 1rem;
+    margin: 0.5rem;
+
+    /*display: inline-block;
+    width: 25%*/
+}
+
+.card:hover {
+    background-color:#dddddd;
+}
+
+.details:focus {
+    outline: 3px solid #6a5acd;
+}
+
+
+

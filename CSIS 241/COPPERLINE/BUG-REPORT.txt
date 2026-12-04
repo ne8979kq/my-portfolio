@@ -1,0 +1,28 @@
+COPPERLINE / LAB 10 DEBUG REPORT
+
+BUG 1 — CRASH
+Expected behavior:
+What actually happened (Console):
+Cause:
+Smallest fix:
+Retest result:
+
+BUG 2 — WRONG RESULT
+Expected behavior:
+What actually happened (Console):
+Cause:
+Smallest fix:
+Retest result:
+
+PROFICIENT — MANUAL ACCESSIBILITY CHECKS
+Check + how you tested                  Result (pass / issue, with evidence)
+1. Keyboard reachability of the three mode buttons:
+2. Visible keyboard focus:
+3. Machine diagram alternative text:
+4. Heading order:
+
+ADVANCED — CONTROL BUTTON TESTS
+Eco click: expected / actual:
+Standard click: expected / actual:
+Overclock click: expected / actual:
+Switch modes without refreshing: expected / actual:

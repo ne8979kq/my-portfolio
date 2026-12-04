@@ -1,0 +1,33 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+.page {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+@media (max-width: 500px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 1.5rem;
+}
+
+.layout > * {
+    border: 1px solid #aaa;
+    padding: 1rem;
+}
+
+nav {
+    display: flex;
+    gap: .75rem;
+}

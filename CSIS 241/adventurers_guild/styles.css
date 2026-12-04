@@ -1,0 +1,511 @@
+/* Mondstadt Adventurers' Guild */
+:root {
+  --ink: #21354b;
+  --night: #122a42;
+  --navy: #1f3951;
+  --gold: #f0cf86;
+  --paper: #fffdf8;
+  --cream: #f8f4eb;
+  --line: #e0d6c5;
+  --muted: #566778;
+  --display: 'Cinzel', Georgia, serif;
+  --body: 'Nunito Sans', Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 400 1rem/1.55 var(--body);
+}
+
+a {
+  color: #285f70;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: #126b76;
+}
+
+a:focus-visible {
+  outline: 3px solid #d29b35;
+  outline-offset: 4px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+figure {
+  margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+}
+
+.container {
+  width: min(1100px, calc(100% - 2.6rem));
+  margin-inline: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: .7rem 1rem;
+  background: #fff;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.eyebrow {
+  margin-bottom: .65rem;
+  color: var(--gold);
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.eyebrow.dark {
+  color: #846631;
+}
+
+.site-header {
+  background: var(--night);
+  box-shadow: 0 4px 14px #0002;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 80px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  font: 700 1rem var(--display);
+  color: #f5e2b5;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: #fff;
+}
+
+.brand-star {
+  font-size: 2.1rem;
+  color: var(--gold);
+}
+
+.brand small {
+  display: block;
+  margin-top: .15rem;
+  color: #b9c9d7;
+  font: 700 .64rem var(--body);
+  letter-spacing: .2em;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+nav a {
+  color: #ebf0f4;
+  font-size: .84rem;
+  font-weight: 800;
+  text-decoration: none;
+  padding: .65rem .8rem;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background: #38536a;
+  color: #fff;
+}
+
+.hero {
+  color: #fff;
+  background: linear-gradient(94deg, #10243fee 0%, #244b67da 63%, #1a4063a5 100%), url('https://upload-os-bbs.hoyolab.com/upload/2022/10/15/245952669/8331af0584560fdfbe3816512306b65a_2293038724647989962.png') center 44% / cover;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(200px, .7fr);
+  align-items: center;
+  gap: 2.5rem;
+  padding: 3.4rem 0;
+}
+
+.hero-copy h1 {
+  max-width: 16ch;
+  margin-bottom: 1rem;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  letter-spacing: -.03em;
+}
+
+.hero-copy h1 em {
+  color: var(--gold);
+  font-style: normal;
+}
+
+.hero-copy>p:not(.eyebrow) {
+  max-width: 48ch;
+  margin-bottom: 1.5rem;
+  font-size: 1.06rem;
+  color: #edf4f6;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  padding: .75rem 1.15rem;
+  border-radius: 6px;
+  background: var(--gold);
+  color: #1e3444;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.button:hover {
+  background: #ffe3a6;
+  color: #162e3f;
+}
+
+.paimon-card {
+  max-width: 310px;
+  justify-self: end;
+  overflow: hidden;
+  background: #faf2e6;
+  color: var(--ink);
+  border: 3px solid #ecd39d;
+  border-radius: 13px;
+  box-shadow: 0 14px 30px #0016;
+  transform: rotate(1deg);
+  text-align: center;
+}
+
+.paimon-card img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center 25%;
+  background: #dce6ec;
+}
+
+.paimon-card>div {
+  padding: .85rem 1.1rem 1rem;
+}
+
+.paimon-card strong {
+  font: 700 1rem var(--display);
+}
+
+.paimon-card p {
+  margin: .3rem 0 0;
+  font-size: .9rem;
+}
+
+.content {
+  padding-block: 3.3rem 3.8rem;
+}
+
+.section-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem;
+  margin-bottom: 1.4rem;
+}
+
+.section-intro h2 {
+  margin: 0;
+  font-size: clamp(1.55rem, 3vw, 2.1rem);
+}
+
+.section-intro>p {
+  max-width: 320px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.board-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(235px, .85fr);
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.commission-list {
+  display: grid;
+  gap: .9rem;
+}
+
+article {
+  padding: 22px;
+}
+
+.commission {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  box-shadow: 0 8px 22px #27394a12;
+}
+
+.commission.featured {
+  border-left: 5px solid #c59c51;
+}
+
+.commission-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tag {
+  font-size: .7rem;
+  letter-spacing: .09em;
+  font-weight: 800;
+  color: #836334;
+}
+
+.reward {
+  padding: .28rem .65rem;
+  background: #f4e6ba;
+  color: #6b5126;
+  border-radius: 5px;
+  font-weight: 800;
+  font-size: .85rem;
+}
+
+.commission h3 {
+  margin: .65rem 0 .65rem;
+  font: 700 1.22rem var(--display);
+}
+
+.commission p {
+  color: #43576b;
+  margin-bottom: .8rem;
+}
+
+.commission .commission-meta {
+  margin-bottom: 0;
+  font-size: .81rem;
+  color: #617183;
+}
+
+.guild-desk {
+  position: relative;
+  padding: 1.4rem;
+  background: #f2e6d2;
+  border: 1px solid #d8c39e;
+  border-radius: 11px;
+}
+
+.guild-desk h2 {
+  font-size: 1.25rem;
+}
+
+.guild-desk ol {
+  margin: .5rem 0 1.35rem;
+  padding-left: 1.3rem;
+}
+
+.guild-desk li {
+  margin: .5rem 0;
+}
+
+.city-view {
+  margin: 0;
+}
+
+.city-view img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #dbe8ee;
+}
+
+.city-view figcaption {
+  color: #586b7a;
+  font-size: .78rem;
+  margin-top: .3rem;
+}
+
+.desk-signoff {
+  margin: 1rem 0 0;
+  font: 600 .92rem var(--display);
+  color: #6b572b;
+}
+
+.elements-strip {
+  padding: 1.4rem 0;
+  border-block: 1px solid #dbc9a7;
+  background: #eee4d3;
+}
+
+.elements-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem;
+}
+
+.elements-inner h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.elements-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: .45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.elements-list li {
+  display: flex;
+  align-items: center;
+  gap: .32rem;
+  background: #fffbf1;
+  border: 1px solid #dbc9a7;
+  border-radius: 50px;
+  padding: .3rem .55rem;
+  font-size: .77rem;
+  font-weight: 800;
+}
+
+.elements-list img {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+}
+
+.site-footer {
+  background: var(--night);
+  color: #dae5ed;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1.45rem 0;
+  font-size: .78rem;
+}
+
+.footer-inner span:first-child {
+  color: var(--gold);
+  font-family: var(--display);
+}
+
+@media (max-width: 760px) {
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    padding: 2.5rem 0;
+  }
+
+  .paimon-card {
+    justify-self: center;
+    width: min(100%, 235px);
+  }
+
+  .paimon-card img {
+    height: 170px;
+  }
+
+  .section-intro {
+    align-items: start;
+    flex-direction: column;
+    gap: .4rem;
+  }
+
+  .board-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .elements-inner {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .elements-list {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 420px) {
+  .container {
+    width: min(100% - 1.4rem, 1100px);
+  }
+
+  .header-inner {
+    flex-direction: column;
+    padding: .65rem 0;
+    gap: .3rem;
+  }
+
+  .brand {
+    font-size: .93rem;
+  }
+
+  .brand-star {
+    font-size: 1.7rem;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.3rem;
+  }
+
+  .commission-top {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

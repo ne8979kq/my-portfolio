@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head><title>Suspicious Fortune Teller</title></head>
+<body>
+  <h1>Suspicious Fortune Teller</h1>
+  <button id="ask">Ask nicely</button>
+  <button id="demand">Demand answers</button>
+  <p id="fortune">The crystal ball is thinking...</p>
+  <script>
+    const fortune = document.querySelector("#fortune");
+    function askNicely() {
+      fortune.textContent = "A mysterious gift approaches.";
+    }
+    function demandAnswers() {
+      fortune.textContent = "You will lose one sock.";
+    }
+    document.querySelector("#ask").addEventListener("click", askNicely);
+    document.querySelector("#demand").addEventListener("click", demandAnswers);
+  </script>
+</body>
+</html>
